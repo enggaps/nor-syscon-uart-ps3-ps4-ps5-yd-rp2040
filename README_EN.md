@@ -10,7 +10,7 @@ A free rig built on the **YD-RP2040** board to read and write **PS4 & PS5 NOR**,
 
 | Platform | Download |
 |---|---|
-| Android (APK) | [Admiral Revert Pro 1.1.49 for Android](https://admiral-chat-api.enggaps.workers.dev/content/media/content/admiral-revert-pro-1.1.49.apk) |
+| Android (APK) | [Admiral Revert Pro 1.1.50 for Android](https://admiral-chat-api.enggaps.workers.dev/content/media/content/admiral-revert-pro-1.1.50.apk) |
 | Windows | Admiral Revert Pro for Windows (coming soon) |
 
 Register a free account from inside the app: enter your name/shop, phone/WhatsApp number, address and a photo, then wait for admin approval. The app unlocks automatically once approved.
