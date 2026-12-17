@@ -10,7 +10,7 @@ Rig gratis dari papan **YD-RP2040** untuk membaca dan menulis **NOR PS4 & PS5**,
 
 | Platform | Unduhan |
 |---|---|
-| Android (APK) | [Admiral Revert Pro 1.1.53 untuk Android](https://admiral-chat-api.enggaps.workers.dev/content/media/content/admiral-revert-pro-1.1.53.apk) |
+| Android (APK) | [Admiral Revert Pro 1.1.54 untuk Android](https://admiral-chat-api.enggaps.workers.dev/content/media/content/admiral-revert-pro-1.1.54.apk) |
 | Windows | Admiral Revert Pro untuk Windows (segera tersedia) |
 
 Daftar akun gratis langsung dari aplikasi: isi nama/toko, No. HP/WhatsApp, alamat, dan foto, lalu tunggu persetujuan admin. Aplikasi terbuka otomatis setelah disetujui.
